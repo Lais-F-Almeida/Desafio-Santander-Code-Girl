@@ -1,5 +1,5 @@
 # Desafio-Santander-Code-Girl
-Guia de estudo sobre a Amazon Web Services, abordando conceitos fundamentais, modelos de custo, principais serviços (EC2, EBS, S3) e arquitetura em nuvem. 
+Guia de estudo sobre a Amazon Web Services, abordando conceitos fundamentais, modelos de custo, principais serviços (EC2, EBS, S3) e arquitetura em nuvem para o desafio do bootcamp. 
 
 
 # O que é AWS?
